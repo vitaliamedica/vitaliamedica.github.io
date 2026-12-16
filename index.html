@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitalia Medica</title>
+<meta name="description" content="Company website for Vitalia Medica, a commission-based medical devices business development partner based in Egypt serving Egypt, the Gulf and Africa. Includes a dark hero with an illustrated patient monitor and ultrasound, product category cards with icons, market facts, a four-step process, compliance checks, FAQ and a contact form. Editorial look with deep slate, white and red accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f171c);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5560,#a9b6bd);--red:#e3120b;--slate:light-dark(#2e6f8e,#7bbad8);--deep:#14323f;--panel:light-dark(#e3ecf0,#172630);--rule:light-dark(#cfd8dd,#2a3a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+p{max-width:68ch;margin:0 0 1em}
+.kicker{color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .w{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",serif;font-size:22px;color:#fff;text-decoration:none}
+.logo svg{width:30px;height:30px}
+nav{margin-inline-start:auto;display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+nav a{color:#dbe7ec;text-decoration:none;font-size:15px}
+nav a:hover{color:#fff}
+nav .cta{background:var(--red);color:#fff;padding:9px 16px;font-weight:600}
+@media(max-width:820px){nav a:not(.cta){display:none}}
+</style>
+<header><div class="w">
+<a class="logo" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" fill="#e3120b"/><path d="M8 8l7 15 7-15" stroke="#fff" stroke-width="3.5" fill="none" stroke-linejoin="round"/></svg>Vitalia Medica</a>
+<nav><a href="#products">Products</a><a href="#partners">Partners</a><a href="#markets">Markets</a><a href="#how">How we work</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Contact us</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:56px 0 0}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(36px,5.2vw,56px)}
+.hero p{color:#c9d8df;font-size:18px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 56px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;border:1.5px solid #fff}
+.ill svg{width:100%;height:auto;display:block}
+.strip{background:#0d2530;color:#dbe7ec}
+.strip .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.strip div{padding:22px 18px 22px 0;border-inline-end:1px solid #24414e}
+.strip div+div{padding-inline-start:18px}.strip div:last-child{border:0}
+.strip b{display:block;font-family:"Source Serif 4",serif;font-size:28px;color:#fff}
+.strip span{font-size:14px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}.strip .w{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div{border:0;padding-inline-start:0!important}}
+</style>
+<section class="hero" id="top"><div class="w">
+<div>
+<div class="kicker" style="color:#ff6b63">Medical devices · Business development</div>
+<h1>Your bridge to hospitals and distributors in Egypt, the Gulf and Africa</h1>
+<p>We help medical device manufacturers enter new markets, and help buyers find reliable, certified suppliers. Commission only: no retainer, no upfront cost.</p>
+<div class="btns"><a class="btn" href="#contact">Become a partner</a><a class="btn ghost" href="#products">See our focus products</a></div>
+</div>
+<div class="ill" aria-label="Illustration of a patient monitor, an ultrasound unit and medical supplies">
+<svg viewBox="0 0 600 400" role="img">
+<rect x="0" y="330" width="600" height="70" fill="#0d2530"/>
+<g>
+<rect x="40" y="60" width="300" height="210" rx="10" fill="#0b1d25" stroke="#3d6a7d" stroke-width="3"/>
+<rect x="58" y="78" width="264" height="150" rx="4" fill="#061218"/>
+<path d="M66 150h40l12-30 14 60 12-45 10 15h40l12-30 14 60 12-45 10 15h44" stroke="#3ee08f" stroke-width="3" fill="none"/>
+<path d="M66 200h60c10 0 10-14 20-14s10 14 20 14h60c10 0 10-14 20-14s10 14 20 14h44" stroke="#5bc0ff" stroke-width="2.5" fill="none"/>
+<text x="250" y="104" fill="#3ee08f" font-family="Inter" font-size="26" font-weight="600">72</text><text x="250" y="122" fill="#3ee08f" font-family="Inter" font-size="11">HR bpm</text>
+<text x="250" y="160" fill="#5bc0ff" font-family="Inter" font-size="22" font-weight="600">98%</text><text x="250" y="176" fill="#5bc0ff" font-family="Inter" font-size="11">SpO2</text>
+<g fill="#3d6a7d"><circle cx="80" cy="248" r="7"/><circle cx="104" cy="248" r="7"/><rect x="250" y="242" width="70" height="12" rx="6"/></g>
+<rect x="180" y="270" width="20" height="60" fill="#3d6a7d"/><rect x="130" y="322" width="120" height="10" rx="5" fill="#3d6a7d"/>
+</g>
+<g>
+<rect x="390" y="120" width="160" height="110" rx="8" fill="#0b1d25" stroke="#3d6a7d" stroke-width="3"/>
+<path d="M410 210 L470 140 L530 210 Z" fill="#1b3a47"/><path d="M430 200 Q470 150 510 200" stroke="#9fc3d3" stroke-width="2" fill="none" opacity=".7"/>
+<rect x="400" y="236" width="140" height="22" rx="4" fill="#24414e"/>
+<rect x="462" y="258" width="16" height="64" fill="#3d6a7d"/><rect x="420" y="320" width="100" height="10" rx="5" fill="#3d6a7d"/>
+<path d="M545 250 q30 10 20 50" stroke="#9fc3d3" stroke-width="3" fill="none"/><rect x="552" y="296" width="22" height="30" rx="8" fill="#e3120b"/>
+</g>
+<g transform="translate(260 300)"><rect width="70" height="30" rx="4" fill="#e3ecf0"/><rect x="10" y="8" width="50" height="14" rx="7" fill="#9fc3d3"/></g>
+</svg>
+</div>
+</div></section>
+<div class="strip"><div class="w">
+<div><b>3</b><span>regions served: Egypt, GCC, Africa</span></div>
+<div><b>5</b><span>focus product categories</span></div>
+<div><b>0</b><span>upfront cost for manufacturers</span></div>
+<div><b>100%</b><span>commission-based, paid on completed sales</span></div>
+</div></div>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.card{border:1px solid var(--rule);padding:24px;background:var(--bg)}
+.card svg{width:44px;height:44px;margin-bottom:12px}
+.card p{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="products"><div class="w">
+<div class="kicker">What we focus on</div>
+<h2>Product categories</h2>
+<p>We concentrate on categories with strong, recurring demand from private hospitals, diagnostic centres and distributors.</p>
+<div class="grid" id="cats"></div>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.split>div{padding:48px 40px}
+.split .a{background:var(--panel)}
+.split .b{background:var(--deep);color:#fff}
+.split .b li{color:#dbe7ec}
+.split ul{list-style:none;padding:0;margin:18px 0 0}
+.split li{padding:12px 0 12px 30px;border-top:1px solid var(--rule);position:relative}
+.split .b li{border-color:#24414e}
+.split li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:8px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}.split>div{padding:36px 20px}}
+</style>
+<section id="partners" style="padding:0"><div class="split">
+<div class="a">
+<div class="kicker">For manufacturers</div>
+<h2>Enter new markets without a local office</h2>
+<ul>
+<li>We find licensed importers and distributors that fit your product line.</li>
+<li>We introduce you to private hospitals, diagnostic centres and laboratories.</li>
+<li>We guide you through local registration and import requirements.</li>
+<li>We represent you in local meetings, follow-ups and negotiations.</li>
+<li>Commission only on completed sales. No retainer.</li>
+</ul>
+</div>
+<div class="b">
+<div class="kicker" style="color:#ff6b63">For distributors and buyers</div>
+<h2>Find certified suppliers faster</h2>
+<ul>
+<li>We shortlist manufacturers with ISO 13485 and CE or FDA certification.</li>
+<li>We check that products are registered, or registrable, in your market.</li>
+<li>We compare options from Europe, Türkiye, China and India.</li>
+<li>We arrange quotations and samples directly from the manufacturer.</li>
+<li>No fee for buyers. The manufacturer pays our commission.</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.mk div{border-top:4px solid var(--red);padding-top:16px}
+.mk b{display:block;font-family:"Source Serif 4",serif;font-size:34px;color:var(--slate);line-height:1.1}
+.mk small{display:block;color:var(--mute);font-size:14px;margin-bottom:10px}
+.mk p{font-size:15px;color:var(--mute)}
+.src{font-size:13px;color:var(--mute);margin-top:18px}
+@media(max-width:820px){.mk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="markets" style="background:var(--panel)"><div class="w">
+<div class="kicker">Where we work</div>
+<h2>Import-led markets with growing demand</h2>
+<div class="mk">
+<div><h3>Egypt</h3><b>~118M</b><small>people</small><p>Our home market. Heavily reliant on imported equipment, with private-sector purchases rising since 2022.</p></div>
+<div><h3>Gulf (GCC)</h3><b>~88%</b><small>of UAE device demand met by imports</small><p>Saudi Arabia and the UAE, where we connect manufacturers with licensed local distributors.</p></div>
+<div><h3>Africa</h3><b>~$4B</b><small>in yearly device imports</small><p>Fast-growing, import-dependent markets reached through partners, with Egypt as the gateway.</p></div>
+</div>
+<p class="src">Figures: US International Trade Administration (Egypt), Ken Research (UAE), UN Economic Commission for Africa (Africa). Rounded estimates.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.steps div{position:relative;padding-top:56px}
+.steps i{position:absolute;top:0;left:0;width:42px;height:42px;background:var(--red);color:#fff;font-style:normal;font-family:"Source Serif 4",serif;font-size:22px;display:grid;place-items:center}
+.steps div:not(:last-child)::after{content:"";position:absolute;top:21px;left:52px;right:-14px;height:2px;background:var(--rule)}
+.steps b{display:block;font-family:"Source Serif 4",serif;font-size:20px;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps div::after{display:none}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how"><div class="w">
+<div class="kicker">How we work</div>
+<h2>From first call to first order</h2>
+<div class="steps">
+<div><i>1</i><b>Agreement</b><p>A clear written agreement: territory, products, commission rate and payment terms.</p></div>
+<div><i>2</i><b>Matching</b><p>We identify qualified buyers or suppliers and verify certification and registration.</p></div>
+<div><i>3</i><b>Introduction</b><p>We connect both sides and support quotations, samples and negotiation.</p></div>
+<div><i>4</i><b>Order & commission</b><p>The buyer orders from the manufacturer. We are paid after the buyer pays.</p></div>
+</div>
+</div></section>
+
+<style>
+.comp{background:var(--deep);color:#fff;padding:48px 0}
+.comp .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:36px;align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badges span{border:1.5px solid #5d8ea2;padding:10px 16px;font-weight:600;font-size:15px}
+.comp p{color:#c9d8df}
+@media(max-width:820px){.comp .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="comp"><div class="w">
+<div><h2>Compliance first</h2><p>We work only with licensed importers and registered products, and we never offer payments or benefits to healthcare staff.</p></div>
+<div class="badges"><span>ISO 13485</span><span>CE marking</span><span>US FDA</span><span>Free Sale Certificate</span><span>EDA registration (Egypt)</span><span>MOHAP / EDE registration (UAE)</span></div>
+</div></section>
+
+<style>
+details{border-bottom:1px solid var(--rule);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--red);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:10px 0 0}
+</style>
+<section id="faq" style="background:var(--panel)"><div class="w" style="max-width:860px">
+<div class="kicker">FAQ</div>
+<h2>Common questions</h2>
+<details><summary>Do you buy or stock products?</summary><p>No. We are a commission-based intermediary. Licensed importers and distributors handle import, storage and delivery.</p></details>
+<details><summary>Who pays your commission?</summary><p>The manufacturer, as a percentage of completed sales agreed in writing. Buyers pay nothing for our service.</p></details>
+<details><summary>Can you help with product registration?</summary><p>We guide you through the requirements and connect you with the licensed local company that files the registration.</p></details>
+<details><summary>Which markets do you start with?</summary><p>Egypt's private healthcare sector first, then licensed distributors in the Gulf, then selected African markets.</p></details>
+<details><summary>Is there an exclusivity requirement?</summary><p>Not necessarily. Territory and exclusivity are agreed case by case in the partnership agreement.</p></details>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}
+.contact p{opacity:.85}
+.mail{font-size:20px;font-weight:600;display:block;color:var(--bg);margin-bottom:6px;overflow-wrap:anywhere}
+form{display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border:1px solid #5d6b73;background:transparent;color:inherit;width:100%}
+select option{color:#121212}
+input:focus,select:focus,textarea:focus,.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{font-size:14px;min-height:1.4em}
+footer{padding:24px 0;font-size:13px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.contact .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="contact"><div class="w">
+<div>
+<div class="kicker">Contact</div>
+<h2>Let's talk about your products</h2>
+<p>Tell us what you make or what you need to source. We reply within two working days.</p>
+<a class="mail" href="mailto:shawkat@vitaliamedica.com">shawkat@vitaliamedica.com</a>
+<a class="mail" href="mailto:info@vitaliamedica.com">info@vitaliamedica.com</a>
+<p>Giza, Egypt</p>
+</div>
+<form id="f">
+<label>Your name<input id="n" required autocomplete="name"></label>
+<label>Company<input id="c" autocomplete="organization"></label>
+<label>I am a<select id="t"><option>Manufacturer</option><option>Distributor / importer</option><option>Hospital / clinic / lab</option><option>Other</option></select></label>
+<label>Message<textarea id="m" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<div class="note" id="note" aria-live="polite"></div>
+</form>
+</div></section>
+<footer><div class="w"><span>© 2026 Vitalia Medica, operated by Sina Tech, Egypt.</span><span>vitaliamedica.com</span></div></footer>
+
+<script>
+{
+const cats=[
+["Medical disposables","Syringes, gloves, cannulas, dressings and surgical consumables with steady repeat demand.",'<path d="M10 34 L34 10" stroke-width="6"/><path d="M30 6l8 8M8 30l6 6"/>'],
+["Patient monitoring & ICU","Multi-parameter monitors, pulse oximeters and critical-care equipment for new private hospitals.",'<rect x="6" y="8" width="32" height="22" rx="2"/><path d="M10 20h6l3-6 4 12 3-6h8"/><path d="M18 36h8M22 30v6"/>'],
+["Laboratory equipment","Analysers and reagents for diagnostic labs, with recurring reagent supply.",'<path d="M17 6h10M19 6v12L9 36h26L25 18V6"/><path d="M13 28h18"/>'],
+["Diagnostic imaging","Ultrasound and X-ray systems, accessories and spare parts.",'<rect x="6" y="8" width="24" height="18" rx="2"/><path d="M12 22l6-8 6 8"/><path d="M32 22q8 4 4 14"/>'],
+["Surgical instruments","Reusable instruments and operating-room equipment.",'<path d="M12 36L30 8M18 36L36 18"/><circle cx="10" cy="38" r="3"/><circle cx="16" cy="38" r="3"/>'],
+["Home-care devices","Blood pressure and glucose meters, nebulisers and mobility aids.",'<path d="M6 22L22 8l16 14"/><path d="M11 18v18h22V18"/><path d="M22 22v10M17 27h10"/>']
+];
+document.getElementById('cats').innerHTML=cats.map(([t,d,i])=>`<div class="card"><svg viewBox="0 0 44 44" fill="none" stroke="#e3120b" stroke-width="3" stroke-linecap="round" aria-hidden="true">${i}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+const f=document.getElementById('f'),note=document.getElementById('note');
+f.addEventListener('submit',e=>{
+e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const body=`Name: ${v('n')}\nCompany: ${v('c')}\nType: ${v('t')}\n\n${v('m')}`;
+const url='mailto:shawkat@vitaliamedica.com?subject='+encodeURIComponent('Partnership enquiry - '+v('c'))+'&body='+encodeURIComponent(body);
+note.textContent='Opening your email app. If nothing opens, email us at shawkat@vitaliamedica.com.';
+location.href=url;
+});
+}
+</script>
+</body>
+</html>
