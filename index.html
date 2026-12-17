@@ -289,9 +289,11 @@ const v=id=>document.getElementById(id).value.trim();
 if(v('hp'))return; // spam bot filled the hidden field
 sb.disabled=true;sb.textContent='Sending…';note.textContent='';
 try{
-const r=await fetch('https://formsubmit.co/ajax/shawkat@vitaliamedica.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
-_subject:'Website enquiry - '+(v('c')||v('n')),_template:'table',_replyto:v('e'),
-Name:v('n'),Email:v('e'),Company:v('c'),Type:v('t'),Message:v('m')})});
+const fd=new FormData();
+const data={access_key:'e55fa343-7c3d-4069-a81d-29765523008d',subject:'Website enquiry - '+(v('c')||v('n')),from_name:'Vitalia Medica website',replyto:v('e'),
+name:v('n'),email:v('e'),company:v('c'),type:v('t'),message:v('m')};
+for(const k in data)fd.append(k,data[k]);
+const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:fd});
 const j=await r.json().catch(()=>({}));
 if(!r.ok||j.success===false||j.success==='false')throw 0;
 f.reset();note.textContent='Thank you. Your message has been sent, and we will reply within two working days.';
